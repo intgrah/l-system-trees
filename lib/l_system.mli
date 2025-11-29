@@ -17,8 +17,3 @@ module type Turtle = sig
   val axiom : symbol list
   val rewrite : symbol -> symbol list
 end
-
-module BinaryTree : Turtle
-module FractalTree : Turtle
-module WillowTree : Turtle
-module BushyTree : Turtle
