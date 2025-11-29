@@ -1,0 +1,4 @@
+(executable
+ (public_name l-system-trees)
+ (name main)
+ (libraries l_system_trees))
